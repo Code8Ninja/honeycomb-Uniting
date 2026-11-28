@@ -1,0 +1,43 @@
+# COL-12 Inheritance Dossier — authorized frozen inheritance package
+
+Mission §03.1–03.9 requires: exact package identification, source paths, versions, hashes, evidence levels, selection, compatibility verification, load/apply evidence.
+
+## I. Frozen baseline examined (read-only, originals untouched)
+
+| ID | Component | Source (HIVE path → Drive folder/file ID) | Version | SHA-256 | Evidence level |
+|----|-----------|-------------------------------------------|---------|---------|----------------|
+| E1 | Historical BIJAK Module Engine (recovered) | `04_ASSET_VAULT/BIJAK/MODULE_ENGINE` (`1ACmLpCpx-d5IJJxULeqoH_2PpoA6tpfI`; manifest `1xGtGxEb4jdHpprTS3ugXq2b_O9vsys_e`; historical_source `1i6k4himWPf7XkYULtdjK7H05v9qVc1hW`) | recovered 2026-11-24, status RECOVERED_REFERENCE_ONLY | 28-file manifest hashes incl. archive `b79979b4cd5161648e97d40e0d480d589aed130632f92575381ebe88973b942a` (from HARVEST_MANIFEST.json — full table embedded in `mission/inheritance/MODULE_ENGINE_HARVEST_MANIFEST.json` copy of record) | Historical-verified (3,682/3,682 checks recorded, NOT rerun); Tiger-coupled; do not execute unchanged |
+| E2 | Colony 02 generator + harvest package | `07_HARVEST_INBOX`-deposited `COL-02-BIJAK-BILATERAL-001_HARVEST` (`1YSfPB1x-Wy18rLQVzFO-Tv_GrJfhPCLu`; report `1Qxe4IWiaU-P6YQWBcPtV-dpemhSFsUa7`; QA `1OYlXB0B2rZP100V0fMfHJ-FiNzb5elcG`; mapping `1fbgGvxLUg2QYlVfgrwNMF6lf12mb35DF`) | v1 (2026-11-27/28) | PDF `cdc1adc68a2e894ce68e858ad61558f7797637b9ee8912cb0060a10d361492f6` (per report read-back) | Product evidence (150 pp, deterministic builds); known weakness W1: authored answers unvalidated; W2: governance-blocked first-principles build |
+| E3 | Colony 03 TriBench engine (answer-registry standard) | `07_HARVEST_INBOX/COL03_COL-03-BIJAK-TRIBENCH-001_20261128T005954Z_f8ad2242` (`1O_AdpKtlpTxm1dudKvI5HWJol3hoVJzl`; HANDOVER `1YlXVERklPz144vjZgznfrzrqt81hNKNM`; SEASON_MANIFEST `1Shnxssl-yzzlCGZXyrDRqyE8mgYjmxuS`; zip `1DTP2strhTHzEZuqoBe8wcNMxhHH546PO` + `.sha256`) | v1.0.1 refined candidate | zip sha256 in deposited `.sha256` file; package 5,405,369 bytes | Candidate (68 arithmetic checks 0 fail recorded); 4M+CPA methodology; Biji-style original mascot precedent |
+| SME23 | FAIZ 23 skill packages | `SME23 candidate assets` folder = deposit `COL03_COL-03-SKILL-DEVELOPMENT-001_20261127T081200Z_a75d52fb` (`1B6NrFP7jTjt_PMs7C23kt6pAjqCIiEB8`; cell `1vudjkM5kNnc9pXJd1LBjE-9OCuDHs7vp`; registry `1X8j7lKCS5MhTtZGZ2vYOWjJi2nkZrbDY`; matrix `1xkR3WdDIm_L-ZllzGaKNHZzJK8DC-zTQ`; TEST_RESULTS `1-TTZqFznBmMolVfHsrxQF5UFyPkJ4zhp`; regression `1rC9QdgsLrB1ojpAUVXBxiV6pOjgOQieU`; benchmark exec `10lfO2LWaSoc-wkxWiBsEA6GvtL9sf4Fx`) | v0.1.1 candidate_pending_sentinel | package sha256 manifest inside package (`file_manifest.sha256` — not readable this runtime, see blocker G-3) | Tool validation EXECUTED by author colony (113/113, 28/28); comparative AI arms designed_not_run; references verified (Rosenshine 2012, CAST 2018, Clements & Sarama 2014, KSSR DSKP) |
+| TUA | TUALANG audit suite (Colony 03) | `tualang/` (`1VZ5bi0GJluWkAABAK3lXt2u0jr9ZI3Sd`): INDEX `1LmhnRshn5FrKIdVrKTfU1W3osVtUiGRT`, ENGINE-AUDIT `14LyOKphc4t9m3bdPcnJmaETAcUbThq1e`, SKILL-AUDIT `1AHi1Mhm8PaUD18htAWikWvln0-5RsWaz`, CONSENSUS `1566Jq0XOPxNtV0kl9MABajg2FAz5UlIO`, EXPERIMENT `1iSUV26Z2cPtCnjgXyeCwd7YmN7rg2EMr`, validator `150iLBpNs54swtsxMCL12BTnqIWQ7BmAb`, samples `1wBuaVQeZ-27w9vG3OHXhWZ3wvHJIyqTX`, validation report `1ohbICxju1AN37UcCr3Y7DQemxYMZsVfW` | 2026-11-28 | downloaded copies hashed in `mission/inheritance/tools/ACQUIRED_sha256.txt` | Audit opinions + one EXECUTED reproducible experiment (validator demo: 3 PASS/1 FAIL/1 MANUAL) |
+| GOV | Common governance | AGENTS.md, START_HERE.md, UNIVERSAL_DNA.md, UHCP.md, SWRMP.md, BIJAK.md (IDs above) | v1.0 / v0.1 (2026-11-27) | read-only, recorded in ENTRY_GATE.md | Common governance (mandatory) |
+
+## II. Load / Apply / Evidence ledger
+
+| Component | ACQUIRED | LOADED | APPLIED | Evidence of utilization | EVALUATED | IMPROVED |
+|-----------|----------|--------|---------|--------------------------|-----------|----------|
+| TUA validator (`bijak_answer_validator.py`) | YES (downloaded, sha256 `2c274939f0030c13a785fe17cb34a020679d4fb5f9e7a3bef898a605d0a9bd15`) | YES (source inspected: AST evaluator, safe_eval, no eval/exec) | YES — EXECUTED on original sample set: reproduced 3 PASS/1 FAIL/1 MANUAL with FAIL on injected `7*8=54` (see `mission/qa/` run log); EXECUTED on COL-12 registry `mission/qa/item_registry.json` via adapted superset `mission/source/validate_registry.py` which imports the inherited `safe_eval` | Run log + report JSON | Candidate tool: effective for arithmetic answers; routes open items to MANUAL (correct honesty behavior) | YES — superset validator adds typed checks (count/order/bond/set/match/compare) while preserving inherited evaluator & MANUAL routing |
+| E3 4M+CPA methodology | YES (HANDOVER + audited description) | YES (methodology adopted) | YES — every concept section in pupil book follows Memahami → Memvisualisasi (objek/gambar) → Mengira → Menguasai; worked examples before independent practice | Pupil book structure + methodology doc | Applied as design contract | YES — extended to a transition-specific readiness-check layer (Kuasai gate per unit) |
+| E3 regression findings (v1.0.0→v1.0.1: 4M clipping, number-line crowding, money clipping, title mismatch) | YES | YES (regression register) | YES — converted to automated layout checks + design rules (see `mission/reports/` QA) | QA report §regression | — | Automated detectors added |
+| E1 audit discipline (question contract, equation ledger, 15 mm border, PDF metadata, answer-book coverage, dual-edition equality) | YES (README + manifest) | YES | YES — reimplemented as PyMuPDF-based layout/QA checks; answer coverage enforced by construction (answer book generated from registry) | QA report | — | Modernized to Typst pipeline |
+| E2 lesson (W1: never overclaim answer accuracy; W2: never silently fall back to first-principles when governance read fails) | YES | YES | YES — QA report separates validator-verified arithmetic vs MANUALLY REVIEWED items; curriculum mapping states exactly which documents were examined | QA report § | — | Prevention gates written into build |
+| SME23 FAIZ design specializations | YES (metadata+evidence) | PARTIAL (design guidance; binaries NOT executed — G-3) | YES — FAIZ-001/002/004/006/007/008/010/011/014/016 specializations used as design requirements (scaffold-fade, misconception-tagged remediation, UDL/adaptation notes, formative checks) | Methodology + parent guide mapping | Tools NOT RUN — no claim made | NO |
+| CAPABILITY_MATRIX pairing recipes | YES | YES | PARTIAL — manual selection recorded (no Ali–Abu/AMIE allocator exists; audit S-2 confirms); selection method documented in methodology §selection | Methodology | — | NO |
+
+## III. Explicitly NOT selected (with reasons)
+
+- **E1 source execution** — Tiger-coupled, ReportLab, multiplication-only scope; executing unchanged forbidden by its own START_HERE; superseded by Typst pipeline for this visual identity.
+- **E2 content.py/build_pdf.py direct reuse** — 82 KB/48 KB ReportLab single-book scripts; Year-1 full-curriculum scope mismatches transition module; W1 unvalidated answers; extractable lesson = deterministic seeded generation + full-structure QA (adopted conceptually).
+- **E3 zip binary reuse** — ReportLab engine + KP2027 mapping is Colony 03's asset; adoption limited to methodology + registry pattern (answer-registry standard per TUALANG P1) without copying code.
+- **FAIZ executable tools (FAIZ-001 planner, FAIZ-002 parser, …)** — binaries unavailable in runtime (G-3); their *functions* reimplemented where needed with provenance noted, e.g. recursive-descent safety borrowed conceptually from F2 hardening.
+- **COL-10 deposit** — empty via connector (G-2); no components.
+- **Competing colonies' current outputs** — none accessed (not authorized).
+
+## IV. New components developed this mission (candidates for harvest, NOT promoted to DNA)
+
+- `mission/source/` Typst design system + page factories (original visual identity "Kiki si Kancil")
+- `mission/source/build_registry.py` → `mission/qa/item_registry.json` (typed item registry: id, objective, skill, difficulty, type, prompt, visual spec, answer, solution, provenance, validation status)
+- `mission/source/validate_registry.py` (superset validator, imports inherited safe_eval)
+- `mission/qa/render_checks.py` (PyMuPDF: page size/margins/overlap/answer-leak/font-embed/page-count/text-extraction)
+- Curriculum + skill mapping with examined-document honesty markers

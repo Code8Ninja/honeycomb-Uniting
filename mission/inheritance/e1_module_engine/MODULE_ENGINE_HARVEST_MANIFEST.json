@@ -1,0 +1,159 @@
+{
+  "source_archive": "BIJAK_MATEMATIK_PENUH_DAN_SUMBER.zip",
+  "source_archive_sha256": "b79979b4cd5161648e97d40e0d480d589aed130632f92575381ebe88973b942a",
+  "status": "RECOVERED_REFERENCE_ONLY",
+  "validation": "Historical README reports 3682/3682 automated checks; no rerun in this recovery.",
+  "files": [
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/README.md",
+      "sha256": "681c651f9ae318436f8733dddda3f7488b3d7125e5ae25c61c243e71f1ca2483",
+      "bytes": 4223
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/RUJUKAN.md",
+      "sha256": "a3b8ca3ab97fbfb616526dd7d640718c9478cd5ea37329e8f34a306e2b66d757",
+      "bytes": 3161
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/answers.py",
+      "sha256": "3b7fa893193e2ebe6a2930ba95a7962e390124e868bff7279c8d9ed222672d80",
+      "bytes": 5135
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/build_all.py",
+      "sha256": "9cc3e4f32e4f6ac39fc04aa286ed54ebdf5e9c98dac4c52703460044467ee6e2",
+      "bytes": 1176
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/build_benchmark.py",
+      "sha256": "bbdb8fb196dd62bee6ec6a565aaf1e633782713bf1ca80a097593b47a1aa3151",
+      "bytes": 29089
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/calendar_data.json",
+      "sha256": "66dd975a90d25116a5d0c31722e352eb5935e8f0239dd1350916ee026e097acf",
+      "bytes": 5916
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/core.py",
+      "sha256": "2f86097c7313b6b35b91f8653787a0df98017ac9cff31e24ecb90eda005ede13",
+      "bytes": 8853
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/daily.py",
+      "sha256": "c32bb06a69c09d337e54225c7da1152a4224612f10a08ed9d2e9692c8a4e63b2",
+      "bytes": 7517
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/game_data.json",
+      "sha256": "7d045c3c03446d789c255b23378f194bb0df77e20eec48f8c70a894a6fa68d5c",
+      "bytes": 8316
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/games.py",
+      "sha256": "4ba76ff4b5ea85cc92b8c3a333696984eb07bdf16e1cb1ee4390335846356287",
+      "bytes": 19178
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/guide.py",
+      "sha256": "2d950ae6d10a3061706243f6462ea7e0cc1a54fe6a7e035cffc192981ffdf2cc",
+      "bytes": 15277
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/main_workbook.py",
+      "sha256": "e93f40f5b0daa2601a7db56bd1f6d6182b5b014225a75538596e49facdbc818e",
+      "bytes": 20082
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/materials.py",
+      "sha256": "1096779801211a77ff3c9e63e5e609f806e36c28e5f19b2c01d5723e40043586",
+      "bytes": 11352
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/tracker.py",
+      "sha256": "c0c4f451aab6d848ddaa1916d674071fae2c7ff0ec4f979f47718a54793a7d80",
+      "bytes": 7811
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/source/validate_full.py",
+      "sha256": "6cadfac5317f783dbb703f608832aad6c391db50d63c7c5746c13fdb5896871f",
+      "bytes": 16557
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/assets/epal.svg",
+      "sha256": "8bdc906fb6b76dba9bc3c6388ab1ec171889f0affb11f89ec8ccd1925f320359",
+      "bytes": 390
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/assets/fonts/LESEN_DejaVu.txt",
+      "sha256": "63d3ba759d12804c5b31a9d5940d855c1820d1f5999e6b0872eb1c7ff045fbc9",
+      "bytes": 3859
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/assets/pensel.svg",
+      "sha256": "1adcf04ba818e55c0ecd4136d46919b0464509a62111bbeecaa676e7607e2e75",
+      "bytes": 419
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/templates/design_system.json",
+      "sha256": "7db41817b0c19ef332b0532dd46cd68dd071a48ed3fee35284850444cdb0a440",
+      "bytes": 907
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/templates/lesson_template.json",
+      "sha256": "73822f4ada8081eacd943c1f7c2ec7e0907efb983907b43b2b34dc87714ecbf3",
+      "bytes": 876
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/templates/templat_halaman.svg",
+      "sha256": "2c87736178e2d13bf8c311b98c016ca2b7bd50a0789cce6dd5fe770f648f1b3a",
+      "bytes": 1538
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/documents.json",
+      "sha256": "8fe80f402f44deff3ead369b57b83a22ebbab6f803caa6da908d3095f98b5b86",
+      "bytes": 1308
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/equations.json",
+      "sha256": "5423e081dd2931942c08432a32c02b99aa841ffe16606fb7407e078abcca5f8a",
+      "bytes": 54451
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/flash_layout.json",
+      "sha256": "cf887b5741ec52cf945de3d0ce4f52207ba3795da7d3be5e63b659ca3cff587f",
+      "bytes": 62918
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/geometry.json",
+      "sha256": "fe18658f30104a0b9cdbc5853c950c539b4fbc8f9de723f3a04da1bdf817f9f2",
+      "bytes": 286058
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/layout.json",
+      "sha256": "031168be3f5c31ed885e904e58068100d60a14d7d812beeb5a3ee95216a475a0",
+      "bytes": 1560119
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/layout_violations.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/pages.json",
+      "sha256": "d3195e56c37d63e9f888597e48c2a2eaa3dabbbaf985e304bd5b5e909937582f",
+      "bytes": 39261
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/questions.json",
+      "sha256": "8ea1200d6d8c4ab5a892d54ad954515d0991626048168af5c8da03dd78020faf",
+      "bytes": 256645
+    },
+    {
+      "path": "04_ASSET_VAULT/BIJAK/MODULE_ENGINE/historical_source/qa/validation_report.json",
+      "sha256": "746b196d45c651d86cf185849300e59bc6e873951bbacb30729639aed97d1aff",
+      "bytes": 449981
+    }
+  ],
+  "excluded": "Original PDF products, rendered QA images, legacy tiger SVG and font binaries. Original source contains embedded Tiger artwork and references; do not execute unchanged for new visual line."
+}

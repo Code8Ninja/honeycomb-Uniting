@@ -1,0 +1,2 @@
+2c274939f0030c13a785fe17cb34a020679d4fb5f9e7a3bef898a605d0a9bd15  mission/inheritance/tools/bijak_answer_validator.py
+d6f1ba4886405eab920c6881df47c429a146b56bf5b38ccde6c9d4b0f5d60f6b  mission/inheritance/tools/sample_exercises.json

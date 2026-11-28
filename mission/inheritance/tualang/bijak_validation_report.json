@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "total": 5,
+    "passed": 3,
+    "failed": 1,
+    "needs_manual_review": 1
+  },
+  "results": [
+    {
+      "id": "ex1",
+      "q": "37 + 25",
+      "stated_ans": 62,
+      "type": "arithmetic",
+      "computed": 62,
+      "status": "pass"
+    },
+    {
+      "id": "ex2",
+      "q": "100 - 38",
+      "stated_ans": 62,
+      "type": "arithmetic",
+      "computed": 62,
+      "status": "pass"
+    },
+    {
+      "id": "ex3",
+      "q": "7 * 8",
+      "stated_ans": 54,
+      "type": "arithmetic",
+      "computed": 56,
+      "status": "FAIL",
+      "reason": "stated 54 != computed 56"
+    },
+    {
+      "id": "ex4",
+      "q": "81 / 9",
+      "stated_ans": 9,
+      "type": "arithmetic",
+      "computed": 9,
+      "status": "pass"
+    },
+    {
+      "id": "ex5",
+      "q": "Nombor genap antara 40 dan 50",
+      "stated_ans": "42, 44, 46, 48",
+      "type": "open",
+      "status": "needs_manual_review",
+      "reason": "non-arithmetic answer; human check required"
+    }
+  ],
+  "validator": "bijak_answer_validator.py",
+  "gate": "mathematical_validation_stage4"
+}

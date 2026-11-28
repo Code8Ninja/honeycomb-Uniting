@@ -1,0 +1,388 @@
+{
+  "season": "SEASON-X1.1_COL-03",
+  "colony": "03",
+  "generation": "X1",
+  "sequence": "1.1",
+  "mission": "COL-03-BIJAK-TRIBENCH-001",
+  "product": "BIJAK Matematik Tahun 1 — Edisi Pembelajaran",
+  "version": "v1.0.1 (refined candidate; v1.0.0 baseline preserved)",
+  "timestamp_utc": "2026-11-28T00:59:43Z",
+  "hive_root": "https://drive.google.com/drive/folders/1tpFydk1WNg3oPeVcLAtEHpTNcRQqGRqp",
+  "harvest_destination": "07_HARVEST_INBOX (candidate, not SEALED)",
+  "status": "CANDIDATE — awaiting Sentinel/Colonel verification; NOT SEALED; NOT for public/commercial release",
+  "deliverables": {
+    "main_pdf": {
+      "path": "02_DELIVERABLES/print/BIJAK_Matematik_Tahun1_Edisi_Pembelajaran_v1.0.1.pdf",
+      "pages": 176,
+      "size": "A4"
+    },
+    "guide_pdf": {
+      "path": "02_DELIVERABLES/guide/BIJAK_Matematik_Tahun1_Panduan_Guru_IbuBapa_v1.0.1.pdf",
+      "pages": 24
+    },
+    "answers_pdf": {
+      "path": "02_DELIVERABLES/answers/BIJAK_Matematik_Tahun1_Buku_Jawapan_v1.0.1.pdf",
+      "pages": 32
+    },
+    "cards_pdf": {
+      "path": "02_DELIVERABLES/cards/BIJAK_Matematik_Tahun1_Kad_Imbas_Aktiviti_v1.0.1.pdf",
+      "pages": 16
+    },
+    "baseline_v1.0.0": "02_DELIVERABLES/baseline_v1.0.0/ (4 PDFs, frozen, immutable)"
+  },
+  "files": [
+    {
+      "path": "01_SOURCE_CODE/README_BUILD.md",
+      "bytes": 3375,
+      "sha256": "1e8a337aec87d773f6167cb36de17eb8eff61f21e504abc21d9fd3df2c623d9a"
+    },
+    {
+      "path": "01_SOURCE_CODE/build.py",
+      "bytes": 100606,
+      "sha256": "135c144c5b7de2e3ed8f563cc1a4bb409ee86cdd4421852bee4156acf74473ca"
+    },
+    {
+      "path": "01_SOURCE_CODE/content.py",
+      "bytes": 28602,
+      "sha256": "dfc541f4bd720119756d60ba7aa4cf5107cd2da23c4efde9f0be029b835e63f1"
+    },
+    {
+      "path": "01_SOURCE_CODE/engine.py",
+      "bytes": 15014,
+      "sha256": "fd3b214092a89a13680bd87f4cb2782468d24f898f9d5a219d92f5b8ff4515b8"
+    },
+    {
+      "path": "02_DELIVERABLES/answers/BIJAK_Matematik_Tahun1_Buku_Jawapan_v1.0.1.pdf",
+      "bytes": 93498,
+      "sha256": "4a13bcbce4a7336a619a778fdb13b88ad01f36318456431d5912b08db68411a3"
+    },
+    {
+      "path": "02_DELIVERABLES/baseline_v1.0.0/BIJAK_Matematik_Tahun1_Buku_Jawapan_v1.0.0.pdf",
+      "bytes": 93495,
+      "sha256": "771fc1256d11d544dce0ff7af9f1feb1596cc9f6992ace4c2d1a304d4337f46a"
+    },
+    {
+      "path": "02_DELIVERABLES/baseline_v1.0.0/BIJAK_Matematik_Tahun1_Edisi_Pembelajaran_v1.0.0.pdf",
+      "bytes": 442353,
+      "sha256": "b46d358f8f0da5cb293ac663c930d9b0b5906f33b4805555aae9c64cd5f3d74e"
+    },
+    {
+      "path": "02_DELIVERABLES/baseline_v1.0.0/BIJAK_Matematik_Tahun1_Kad_Imbas_Aktiviti_v1.0.0.pdf",
+      "bytes": 74802,
+      "sha256": "d9e7dd480cebf50b86dbf1b53d9c643ebb36011e07a3aff210077d82fab59fd2"
+    },
+    {
+      "path": "02_DELIVERABLES/baseline_v1.0.0/BIJAK_Matematik_Tahun1_Panduan_Guru_IbuBapa_v1.0.0.pdf",
+      "bytes": 88063,
+      "sha256": "0265f1499b9f38cf0f56dbffcd59a0a8c45d6b978bd59651fea2321edcc37d88"
+    },
+    {
+      "path": "02_DELIVERABLES/cards/BIJAK_Matematik_Tahun1_Kad_Imbas_Aktiviti_v1.0.1.pdf",
+      "bytes": 74806,
+      "sha256": "6e230a88be92c5df10b367db2c6d86227ea0934a0cc36468760b249ca9c2ceb8"
+    },
+    {
+      "path": "02_DELIVERABLES/guide/BIJAK_Matematik_Tahun1_Panduan_Guru_IbuBapa_v1.0.1.pdf",
+      "bytes": 88067,
+      "sha256": "71ca5ad32c7268d771ce9eb7c78fe06eb0f1516f8a1bbb9e80b58bf88b2aac8a"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/cover_back_v1.0.1.png",
+      "bytes": 237659,
+      "sha256": "e1b7b646f9c4848f01ec1697f980f49ee4bde4ade3c8da3b4c905e8d78411ac4"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/cover_front_v1.0.1.png",
+      "bytes": 137498,
+      "sha256": "eabbef09eea8f60487903044ab511e6e1e99b3e24dc87a98aeaa41a82bfbd1f0"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/preview_strip_v1.0.1.jpg",
+      "bytes": 844632,
+      "sha256": "181137e74cf5f17a2a7185326f581c752fd6ddad79e86167c59c1cea8bbd78f9"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/sample_U1_v1.0.1.png",
+      "bytes": 134509,
+      "sha256": "08683f62e8ba31426a4e1c24bc3b22665e4868b3fca1259f35be7c3ae89fe53e"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/sample_U2_v1.0.1.png",
+      "bytes": 130185,
+      "sha256": "c0c5e01b2266104e5586d5e50f5f7aaddb4a1b3aa3d5162332cd4f7b90b31313"
+    },
+    {
+      "path": "02_DELIVERABLES/preview/sample_U5_v1.0.1.png",
+      "bytes": 135431,
+      "sha256": "125160b1a56d085729513d69c1dedd690e8971304e943dca0f228d0ded29abe5"
+    },
+    {
+      "path": "02_DELIVERABLES/print/BIJAK_Matematik_Tahun1_Edisi_Pembelajaran_v1.0.1.pdf",
+      "bytes": 441884,
+      "sha256": "4511fe66d43286751d194f1ca78442d9e1441ac2e3c1e4f8b45b6c74faf03883"
+    },
+    {
+      "path": "03_RESEARCH/CLAIM_MATRIX.md",
+      "bytes": 3183,
+      "sha256": "a1bccaa99ec953d076330a63093e60d3e36d29498466a1d9c192c29d714b57b1"
+    },
+    {
+      "path": "03_RESEARCH/CURRICULUM_MAPPING.md",
+      "bytes": 7536,
+      "sha256": "c3667d3357e80b8732c0c5b3928caafa79ec0ddcf7ddfc8b318284dedb8a6dfc"
+    },
+    {
+      "path": "03_RESEARCH/DESIGN_SYSTEM.md",
+      "bytes": 4792,
+      "sha256": "d9141aa7d4ee0e938f24ed5a27591a62699cb0a4a958487552554ed08ac14e75"
+    },
+    {
+      "path": "03_RESEARCH/PROVENANCE.md",
+      "bytes": 6250,
+      "sha256": "652925a1325ae5b13f4d118ef89258eb5e1e32a16d67b75f21abfc2b578cd923"
+    },
+    {
+      "path": "04_ASSETS/LESEN_DejaVu.txt",
+      "bytes": 388,
+      "sha256": "6f17da9fbef6912346af36dfafa64978e3696ce97c402228df6dd113386db005"
+    },
+    {
+      "path": "04_ASSETS/design_system.json",
+      "bytes": 681,
+      "sha256": "d652f1eaa3dd7db3bbb17fef5ff6758af05336174969cd0895c87ab7885a4395"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/answer_registry.json",
+      "bytes": 24186,
+      "sha256": "cb11f2917dd043c2118259b9493909415122191b0a782b55f9dcf7e9bb439eb1"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_001.png",
+      "bytes": 106945,
+      "sha256": "c0424a2919ca9140ae26d8e069015695739b51fb5370c2ee0cb4ff2baae51ac3"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_002.png",
+      "bytes": 147539,
+      "sha256": "47fa55940f5aac64c9bdcd9f69e3d45f439219eb159b34543189eb14cd3bdfcd"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_003.png",
+      "bytes": 127541,
+      "sha256": "294fd7986ba36e7f8d39f983f7cb138f2edf69a1723e512b12638e068029bb1a"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_004.png",
+      "bytes": 90540,
+      "sha256": "4564f74d9e4e570cf482ad92c5105b3958dd02b130737a79aac237ee60f6d9af"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_005.png",
+      "bytes": 75231,
+      "sha256": "2ee48e7d612c6794ccf32173c63f678cd54635e3036d61906376ade312f24ea9"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_006.png",
+      "bytes": 77373,
+      "sha256": "a00ad913f290380f08ed0e2c073cc28f834650ec67b15afe4965d6a9bc216103"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_007.png",
+      "bytes": 76649,
+      "sha256": "a80c6cca1cc6d256a31657229f260bf3e7ed4c34b46cea0640b4f18d628eaada"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_008.png",
+      "bytes": 84620,
+      "sha256": "087d87739226bf039309769b561c044536d887e7f446a52e515fc8cda63e6aa2"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_009.png",
+      "bytes": 109909,
+      "sha256": "89a5927bcad45d1b5b303a2a6f82c211f68ac31e9596b234e7c782e9b7693865"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_010.png",
+      "bytes": 84278,
+      "sha256": "971d4ec4ab186ca21827448e108dc0b965e3670a35c4672a50f918a99bbf4072"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_011.png",
+      "bytes": 86949,
+      "sha256": "2140ca0ed561ad554778def335b6173dd0e360f806f0d960d0855ad3c191860b"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_012.png",
+      "bytes": 102546,
+      "sha256": "cde6fe6ab8e1bde214db7d18f6907652c17420435b8b3ebbfb32e48966cc3304"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_017.png",
+      "bytes": 101621,
+      "sha256": "3eb322534977312827a213a32d6dd7d6c7be0950aa39ca68d13118323d7da60a"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_027.png",
+      "bytes": 66320,
+      "sha256": "0d183eaffeb26fca622729e9d0c9b469ce4bccf7e2d17e4402d24d75b4a91237"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_028.png",
+      "bytes": 63625,
+      "sha256": "2d9e1702325cfcad1fada0cd53c780ed2fe0168239c3f96d49812fa37a66a1bb"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_033.png",
+      "bytes": 65985,
+      "sha256": "3e4f173c56d2f447ee41933d5686706ae031ab5b06857a3e3ea6e22b712ebab4"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_051.png",
+      "bytes": 88457,
+      "sha256": "953aa3baa5b9092bf0620e68a8aa160ce740f3e658ecf49ad32483cf9405555d"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_052.png",
+      "bytes": 69639,
+      "sha256": "66c66543ad82f81c7aca6afebbde4ad3e428e6401ee9be463334fd7ecbc88bd1"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_056.png",
+      "bytes": 99310,
+      "sha256": "b9d0efeee6caf4c47c898b318d5c8d63db6e3bd1d44325880d5a782c76a8d611"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_087.png",
+      "bytes": 86895,
+      "sha256": "ace506c3011d88728e9f589973e9fd49a0e4a2b2a2dac91dc96143ec2ec801d8"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_088.png",
+      "bytes": 71421,
+      "sha256": "d8946bea13930d3f06159501bfb1c323b0aee946560f2ed2663143c8d65ca8e3"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_103.png",
+      "bytes": 88751,
+      "sha256": "aefcef6f1459d138485e293deae9d8cf9f11543f4a058acc4e2f09432732842b"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_104.png",
+      "bytes": 68931,
+      "sha256": "a31d7e5fb05df1d3ca68aa0a5a09e16ee0ce863cc139f797e159f20afbb4ac74"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_117.png",
+      "bytes": 86934,
+      "sha256": "38df14e9f3158687bbae79eccdba770e6d04463ee41f26a3fc1deb52534bd3c6"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_118.png",
+      "bytes": 104406,
+      "sha256": "602599973dc7f174cb2001bfb921a77dd7b2b0d6973d6c1a49e35cb1e74a764b"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_133.png",
+      "bytes": 87778,
+      "sha256": "e023b2fe9fcc3979de36784247f3865d173bbd576c73cf37873abe71dfc4768d"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_134.png",
+      "bytes": 64359,
+      "sha256": "1c3922cbf1460cfe1dbe692c9e94896affdc9c237f2e2f3fc2eaa49f035731b3"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_147.png",
+      "bytes": 89450,
+      "sha256": "1a585618d720aa6dcf53ba138364ba3bc2607edf434d10b8286ffdec7e941d6b"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_149.png",
+      "bytes": 79960,
+      "sha256": "0147610337cb2e5f09baafdfdf4cc48137e289f6591f6efa9e926288439fbc57"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_159.png",
+      "bytes": 67820,
+      "sha256": "6650c8360f09d53474bf47042eeeb552ee08ebe532af81cbddff886a16dd4716"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_166.png",
+      "bytes": 83328,
+      "sha256": "a5171ca6ecb7767e2487776ff85fc8c12d5d450d4a6071fc7e890c4468c35d1f"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_167.png",
+      "bytes": 73141,
+      "sha256": "68523000dfc0e6da2503fe06a984664d3d33fc75a8dc931adbadec0c43e499e1"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_171.png",
+      "bytes": 60382,
+      "sha256": "2b99f4062f4a78394c5194ddfb2e78988acd73c94c8128d0914e6a21de4a2e88"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_174.png",
+      "bytes": 66971,
+      "sha256": "496d123bbc9c4c1f9d46aa3be145af69b16210bdc3b30982d6807cb00abaa895"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders/page_176.png",
+      "bytes": 51385,
+      "sha256": "cb0b5b49c7e007a822232b565e8ef6ada7e5b586150f01a42846872c5be79b07"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders_v101/page_003.png",
+      "bytes": 129228,
+      "sha256": "c601dd03f3de084e34c148ec7dcd8551758ab582b0659e0eb317eb59794dde9f"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders_v101/page_017.png",
+      "bytes": 95149,
+      "sha256": "429c8f9b41b95ec3393e09469f2f8b62f00d2ba9e28589301832c77391b533ad"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders_v101/page_056.png",
+      "bytes": 99226,
+      "sha256": "6bdb8cde7d86b534204561539f8a3fb0fe8286570b2571d46a79a9b269427802"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/renders_v101/page_088.png",
+      "bytes": 101335,
+      "sha256": "91aa602f0f1ffd09c4f5c82651ea75e17ca92e701531afaa7d684763bbea2346"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/validate.py",
+      "bytes": 3123,
+      "sha256": "100ffa305ec3d67b75f7e8e7f92f2055dc823ee13da51ede2b7263e3edaa28fc"
+    },
+    {
+      "path": "05_TEST_EVIDENCE/validation_report.json",
+      "bytes": 1721,
+      "sha256": "656a3b91ffc8532ca9bec36db2f2c85e5271b0fa61c598cbb051ef26d18f33d4"
+    },
+    {
+      "path": "06_OPERATIONAL_MEMORY/EVIDENCE.md",
+      "bytes": 13414,
+      "sha256": "19f36e827dc50736434a2010e23a6fbc86da30693ee2a44b75d194a53ed127a1"
+    }
+  ],
+  "total_files": 67,
+  "total_bytes": 6611680,
+  "dependencies": [
+    "Python 3.11+",
+    "ReportLab 5.x",
+    "Pillow",
+    "pypdf",
+    "PyMuPDF (QA only)",
+    "DejaVu Sans (OFL, environment)"
+  ],
+  "provenance": "See 03_RESEARCH/PROVENANCE.md; all illustrations original vector code; no Tiger assets; historical engine not executed",
+  "verification": "See 05_TEST_EVIDENCE/validation_report.json (v1.0.0 PASS; v1.0.1 visual fixes verified); independent Sentinel gate required before SEALED",
+  "limitations": [
+    "KP2027 exact Standard Pembelajaran wording/diagram audit pending (provisional alignment)",
+    "No learner trials, independent educational validation, efficacy/retention study, KPM certification, or commercial acceptance",
+    "No real-browser runtime test (print-first; no interactive module in v1.0.x)",
+    "4M benefits pending controlled validation"
+  ]
+}

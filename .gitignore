@@ -1,0 +1,8 @@
+# build outputs (recreated by build_all.py)
+mission/source/out/
+__pycache__/
+*.pyc
+# connector download scratch
+google_drive/
+# never commit secrets
+.env

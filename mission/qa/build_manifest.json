@@ -1,0 +1,24 @@
+{
+ "mission": "COL-12-BIJAK-FIRSTSTEP-001",
+ "built_utc": "2026-11-28T14:49:34.446440Z",
+ "files": {
+  "01_BIJAK_FirstStep_Pupil_Book.pdf": {
+   "sha256": "9dee0480c35b50839ad95f921a762db75a81f4510b2974ffbd0bbfa36807ba7d",
+   "bytes": 6434152
+  },
+  "02_BIJAK_FirstStep_Answer_Book.pdf": {
+   "sha256": "b00b11bcb24821a743c5e6bc3285b17f3d7675823f92a6f524685fda4feccae9",
+   "bytes": 1496973
+  },
+  "03_BIJAK_FirstStep_Parent_Teacher_Guide.pdf": {
+   "sha256": "a5428d03f57bb103ec5cfdc92013a1e14747bfefd63af9969dbf63383de13099",
+   "bytes": 2463282
+  }
+ },
+ "deliverable_04_zip": {
+  "path": "deliverables/04_Source_And_Assets.zip",
+  "sha256": "33242b1f04243311e1c894f82580af12c21798f3fdd900708be11e4505ba7c4e",
+  "bytes": 7968226,
+  "files": 49
+ }
+}

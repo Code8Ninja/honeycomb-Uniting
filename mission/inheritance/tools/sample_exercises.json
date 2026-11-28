@@ -1,0 +1,7 @@
+[
+  { "id": "ex1", "q": "37 + 25", "ans": 62, "type": "arithmetic" },
+  { "id": "ex2", "q": "100 - 38", "ans": 62, "type": "arithmetic" },
+  { "id": "ex3", "q": "7 * 8", "ans": 54, "type": "arithmetic" },
+  { "id": "ex4", "q": "81 / 9", "ans": 9, "type": "arithmetic" },
+  { "id": "ex5", "q": "Nombor genap antara 40 dan 50", "ans": "42, 44, 46, 48", "type": "open" }
+]

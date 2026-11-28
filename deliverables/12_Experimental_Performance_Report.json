@@ -1,0 +1,31 @@
+{
+  "mission": "COL-12-BIJAK-FIRSTSTEP-001",
+  "generated": "2026-11-28",
+  "policy": "Measured outcomes only. NO capability-improvement claims.",
+  "experiments": [
+    {"id": "E-1", "name": "Reproduce TUALANG EXPERIMENT-001 with inherited validator",
+     "method": "Run mission/inheritance/tools/bijak_answer_validator.py on 5 acquired sample exercises",
+     "n": 5, "result": "3 PASS / 1 FAIL (ex3: stated 7*8=54, computed 56) / 1 MANUAL", "verdict": "REPRODUCED"},
+    {"id": "E-2", "name": "Registry arithmetic correctness under inherited safe_eval",
+     "method": "All arithmetic answers computed via safe_eval; independently re-computed by validate_registry.py",
+     "n": 71, "result": "71/71 PASS", "verdict": "CONFIRMED"},
+    {"id": "E-3", "name": "Page-anchor determinism",
+     "method": "Two-pass typst compile; metadata query; duplicate/gap assertions vs registry",
+     "n": 196, "result": "196 anchors, 0 duplicates, 0 gaps", "verdict": "CONFIRMED"},
+    {"id": "E-4", "name": "Page-map stability under TOC reflow",
+     "method": "Fixed-point check of page map across compile passes",
+     "n": 62, "result": "stable", "verdict": "CONFIRMED"},
+    {"id": "E-5", "name": "Render verification",
+     "method": "117 pages rendered at 150 dpi; automated geometry/font/empty/leak checks; human inspection of 21 contact sheets",
+     "n": 117, "result": "0 empty pages, 0 A4 deviations, 0 leaks, 0 raw-code spans; defects found were fixed and re-rendered", "verdict": "PASS"}
+  ],
+  "environment_notes": {
+    "typst_python_api": "0.15.2 (multiple breaking changes vs docs; recorded in defect register)",
+    "pip_flag": "--break-system-packages required",
+    "runtime_constraints": "no GPU; single-machine deterministic pipeline"
+  },
+  "not_claimed": [
+    "No comparative capability baseline was run; no improvement claims.",
+    "No child/educator testing; no learning-outcome claims."
+  ]
+}

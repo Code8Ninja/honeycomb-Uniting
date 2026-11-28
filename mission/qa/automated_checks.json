@@ -1,0 +1,54 @@
+{
+ "books": {
+  "pupil": {
+   "pdf": "01_BIJAK_FirstStep_Pupil_Book.pdf",
+   "pages": 62,
+   "a4_all": true,
+   "fonts": [
+    "CYIMLR+Nunito-Regular",
+    "ETADQF+FredokaOne-Regular",
+    "GZLYDQ+Baloo2-Regular",
+    "LQGFPR+Baloo2-Bold",
+    "OMMPIC+LibertinusSerif-Regular-Identity-H",
+    "PACZIO+DejaVuSans",
+    "QMKBSO+Nunito-Bold"
+   ],
+   "empty_pages": [],
+   "rendered_dpi": 150,
+   "contact_sheets": 11
+  },
+  "answers": {
+   "pdf": "02_BIJAK_FirstStep_Answer_Book.pdf",
+   "pages": 39,
+   "a4_all": true,
+   "fonts": [
+    "ERMOIF+Baloo2-Bold",
+    "NDBXWU+FredokaOne-Regular",
+    "NEDYEJ+Nunito-Regular",
+    "PACZIO+DejaVuSans",
+    "SMSRRM+Nunito-Bold"
+   ],
+   "empty_pages": [],
+   "rendered_dpi": 150,
+   "contact_sheets": 7
+  },
+  "guide": {
+   "pdf": "03_BIJAK_FirstStep_Parent_Teacher_Guide.pdf",
+   "pages": 16,
+   "a4_all": true,
+   "fonts": [
+    "JYKZHO+Baloo2-Bold",
+    "NKMNQU+FredokaOne-Regular",
+    "PACZIO+DejaVuSans",
+    "UPNZDB+Nunito-Regular"
+   ],
+   "empty_pages": [],
+   "rendered_dpi": 150,
+   "contact_sheets": 3
+  }
+ },
+ "leak_scan": {
+  "pupil": []
+ },
+ "notes": []
+}

@@ -1,0 +1,68 @@
+{
+ "mission": "COL-12-BIJAK-FIRSTSTEP-001",
+ "generated": "2026-11-28",
+ "fonts": {
+  "source": "npm @expo-google-fonts (fredoka-one 0.2.3, baloo-2, nunito) + DejaVu core",
+  "files": [
+   "Baloo2_400Regular.ttf",
+   "Baloo2_500Medium.ttf",
+   "Baloo2_600SemiBold.ttf",
+   "Baloo2_700Bold.ttf",
+   "Baloo2_800ExtraBold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "DejaVuSans.ttf",
+   "FredokaOne_400Regular.ttf",
+   "Nunito_400Regular.ttf",
+   "Nunito_500Medium.ttf",
+   "Nunito_600SemiBold.ttf",
+   "Nunito_700Bold.ttf",
+   "Nunito_800ExtraBold.ttf"
+  ]
+ },
+ "images": {
+  "cover_art.png": {
+   "sha256": "5615f75cf7358530fb016a347d8ec958fd6b31d07189ac86b3fe15d0a77fddca",
+   "bytes": 1398394
+  },
+  "kiki_cheer.png": {
+   "sha256": "c00a7cc747ff6307bb3be6bb19094b347f1390a29821577138d50cc94d405430",
+   "bytes": 1075013
+  },
+  "kiki_think.png": {
+   "sha256": "8ca6d671252a8e66a0cede4efb6ca9e06520080d587cd3a553ffb5c18b9e43c6",
+   "bytes": 1298005
+  },
+  "kiki_wave.png": {
+   "sha256": "84c31bb04350a13843063beffac9330f066e410f7366c9e745e8ca832630f0cd",
+   "bytes": 959485
+  },
+  "kiki_write.png": {
+   "sha256": "04a51c959a8f69322ad8bc3a22cc426a97eeb7593f705edc67564a47eb515655",
+   "bytes": 1286023
+  }
+ },
+ "builds": {
+  "mission": "COL-12-BIJAK-FIRSTSTEP-001",
+  "built_utc": "2026-11-28T14:49:34.446440Z",
+  "files": {
+   "01_BIJAK_FirstStep_Pupil_Book.pdf": {
+    "sha256": "9dee0480c35b50839ad95f921a762db75a81f4510b2974ffbd0bbfa36807ba7d",
+    "bytes": 6434152
+   },
+   "02_BIJAK_FirstStep_Answer_Book.pdf": {
+    "sha256": "b00b11bcb24821a743c5e6bc3285b17f3d7675823f92a6f524685fda4feccae9",
+    "bytes": 1496973
+   },
+   "03_BIJAK_FirstStep_Parent_Teacher_Guide.pdf": {
+    "sha256": "a5428d03f57bb103ec5cfdc92013a1e14747bfefd63af9969dbf63383de13099",
+    "bytes": 2463282
+   }
+  }
+ },
+ "deliverable_04_zip": {
+  "path": "deliverables/04_Source_And_Assets.zip",
+  "sha256": "33242b1f04243311e1c894f82580af12c21798f3fdd900708be11e4505ba7c4e",
+  "bytes": 7968226,
+  "files": 49
+ }
+}

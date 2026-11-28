@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "id": "HARV-COL03-SKILLDEV001-20261127T081200Z-a75d52fb",
+    "kind": "skill",
+    "title": "FAIZ Clone Specialized Intelligence Development \u2014 23 SME skill packages (v0.1.1 refined candidate)",
+    "version": "0.1.1",
+    "mission": "COL-03-SKILL-DEVELOPMENT-001",
+    "colony": "COLONY_03",
+    "parent": "BIJAK_EDUCATION",
+    "state": "candidate",
+    "independent": false,
+    "created": "2026-11-27T08:12:00Z",
+    "supersedes": "v0.1.0 (baseline preserved, deposit COL03_COL-03-SKILL-DEVELOPMENT-001_20261127T071637Z_726e6fcf)"
+  },
+  "provenance": {
+    "built_by": "Colony 03 worker (mission execution)",
+    "build_utc": "2026-11-27T08:15:00Z",
+    "source": "local workspace /home/user/swarm_build/BIJAK_EDUCATION",
+    "baseline_zip": "BIJAK_EDUCATION_20261127T071637Z.zip",
+    "candidate_zip": "BIJAK_EDUCATION_20261127T081200Z.zip",
+    "file_count": 457,
+    "sha256_manifest": "file_manifest.sha256"
+  },
+  "license": {
+    "package_license": "internal mission use; see PROVENANCE_AND_LICENSE.md",
+    "third_party": "references cite published works; no redistributed third-party content beyond brief factual summaries"
+  },
+  "evidence": {
+    "regression": "tests/results/regression_v0.1.1.json (113/113: 31 positive, 20 negative, 12 boundary, 50 malformed)",
+    "benchmarks_tool": "tests/results/benchmark_execution_v0.1.1.json (28/28 executed tool-capability tasks)",
+    "benchmarks_ai_arms": "designed_not_run (no model-comparison harness; no comparative AI claims)",
+    "references_verified": "evidence/TEST_RESULTS.md \u00a74 (Rosenshine 2012, CAST 2018, Clements&Sarama 2014, KSSR DSKP verified against public sources 2026-11-27)",
+    "structural": "23/23 manifests valid (validate_cell, 0 errors); registry 23 @0.1.1; matrix 23 nodes @0.1.1"
+  },
+  "limitations": [
+    "Candidate for Sentinel re-audit \u2014 NOT promoted to validated Skill Bank",
+    "Comparative AI capability evaluation (arms A/B/C) designed_not_run; no superiority claims",
+    "Tool validation \u2260 AI capability evaluation; recorded separately",
+    "No trained weights, no human SME participation, no endorsements claimed",
+    "Page-level citation claims not asserted; verify originals before high-stakes use"
+  ],
+  "review": {
+    "requested_action": "Sentinel re-audit of v0.1.1 corrections (F1-F8 + extra hardening)",
+    "promote_to_skill_bank": false
+  }
+}
